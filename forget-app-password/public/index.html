@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Forgot Password</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="toggle-container">
+    <label class="switch">
+      <input type="checkbox" id="darkToggle">
+      <span class="slider"></span>
+    </label>
+    <span>Dark Mode</span>
+  </div>
+
+  <div class="container">
+    <h2>Forgot Password</h2>
+
+    <input type="text" id="emailOrPhone" placeholder="Enter Email or Phone">
+
+    <button id="resetBtn" onclick="resetPassword()">
+      <span id="btnText">Reset Password</span>
+      <div class="spinner" id="spinner"></div>
+    </button>
+
+    <p id="message"></p>
+    <p id="newPass"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
